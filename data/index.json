@@ -6,7 +6,7 @@
    "folder": "atari2600",
    "listing": "https://minerva-archive.org/browse/No-Intro/Atari%20-%20Atari%202600/",
    "igdb": "atari2600",
-   "updated": "2026-11-12T18:11:28.924Z",
+   "updated": "2026-11-29T01:42:50.855Z",
    "titles": 674,
    "covers": 652,
    "details": 606
@@ -116,7 +116,7 @@
    "folder": "gb",
    "listing": "https://minerva-archive.org/browse/No-Intro/Nintendo%20-%20Game%20Boy/",
    "igdb": "gb",
-   "updated": "2026-11-12T17:36:03.468Z",
+   "updated": "2026-11-29T01:42:50.858Z",
    "titles": 1614,
    "covers": 1425,
    "details": 1104
@@ -127,7 +127,7 @@
    "folder": "gba",
    "listing": "https://minerva-archive.org/browse/No-Intro/Nintendo%20-%20Game%20Boy%20Advance/",
    "igdb": "gba",
-   "updated": "2026-11-12T17:39:06.804Z",
+   "updated": "2026-11-29T01:42:50.861Z",
    "titles": 2228,
    "covers": 2149,
    "details": 1555
@@ -138,7 +138,7 @@
    "folder": "gbc",
    "listing": "https://minerva-archive.org/browse/No-Intro/Nintendo%20-%20Game%20Boy%20Color/",
    "igdb": "gbc",
-   "updated": "2026-11-12T17:37:32.650Z",
+   "updated": "2026-11-29T01:42:50.863Z",
    "titles": 1708,
    "covers": 1283,
    "details": 997
@@ -160,7 +160,7 @@
    "folder": "n64",
    "listing": "https://minerva-archive.org/browse/No-Intro/Nintendo%20-%20Nintendo%2064%20%28BigEndian%29/",
    "igdb": "n64",
-   "updated": "2026-11-12T17:35:02.703Z",
+   "updated": "2026-11-29T01:42:50.865Z",
    "titles": 549,
    "covers": 522,
    "details": 488
@@ -182,7 +182,7 @@
    "folder": "nes",
    "listing": "https://minerva-archive.org/browse/No-Intro/Nintendo%20-%20Nintendo%20Entertainment%20System%20%28Headered%29/",
    "igdb": "nes",
-   "updated": "2026-11-12T17:31:43.819Z",
+   "updated": "2026-11-29T01:42:50.998Z",
    "titles": 3900,
    "covers": 2388,
    "details": 1294
@@ -193,7 +193,7 @@
    "folder": "snes",
    "listing": "https://minerva-archive.org/browse/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/",
    "igdb": "snes",
-   "updated": "2026-11-12T17:34:48.102Z",
+   "updated": "2026-11-29T01:42:51.029Z",
    "titles": 2483,
    "covers": 2333,
    "details": 1195
@@ -248,7 +248,7 @@
    "folder": "megadrive",
    "listing": "https://minerva-archive.org/browse/No-Intro/Sega%20-%20Mega%20Drive%20-%20Genesis/",
    "igdb": "genesis-slash-megadrive",
-   "updated": "2026-11-12T17:49:17.697Z",
+   "updated": "2026-11-29T01:42:51.036Z",
    "titles": 1730,
    "covers": 1433,
    "details": 1244
@@ -336,7 +336,7 @@
    "folder": "gc",
    "listing": "https://minerva-archive.org/browse/Redump/Nintendo%20-%20GameCube%20-%20NKit%20RVZ%20%5Bzstd-19-128k%5D/",
    "igdb": "ngc",
-   "updated": "2026-11-12T17:40:04.860Z",
+   "updated": "2026-11-29T01:42:51.041Z",
    "titles": 1102,
    "covers": 906,
    "details": 702
@@ -347,7 +347,7 @@
    "folder": "wii",
    "listing": "https://minerva-archive.org/browse/Redump/Nintendo%20-%20Wii%20-%20NKit%20RVZ%20%5Bzstd-19-128k%5D/",
    "igdb": "wii",
-   "updated": "2026-11-12T17:46:43.416Z",
+   "updated": "2026-11-29T01:42:51.043Z",
    "titles": 2185,
    "covers": 2108,
    "details": 1687
@@ -435,7 +435,7 @@
    "folder": "psx",
    "listing": "https://minerva-archive.org/browse/Redump/Sony%20-%20PlayStation/",
    "igdb": "ps",
-   "updated": "2026-11-12T17:58:09.616Z",
+   "updated": "2026-11-29T01:42:51.055Z",
    "titles": 6511,
    "covers": 5581,
    "details": 3652
@@ -446,7 +446,7 @@
    "folder": "ps2",
    "listing": "https://minerva-archive.org/browse/Redump/Sony%20-%20PlayStation%202/",
    "igdb": "ps2",
-   "updated": "2026-11-12T18:04:58.596Z",
+   "updated": "2026-11-29T01:42:51.110Z",
    "titles": 6787,
    "covers": 5206,
    "details": 3849
@@ -468,7 +468,7 @@
    "folder": "psp",
    "listing": "https://minerva-archive.org/browse/Redump/Sony%20-%20PlayStation%20Portable/",
    "igdb": "psp",
-   "updated": "2026-11-12T18:06:48.104Z",
+   "updated": "2026-11-29T01:42:51.115Z",
    "titles": 2222,
    "covers": 1807,
    "details": 1536

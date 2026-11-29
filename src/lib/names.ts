@@ -144,9 +144,9 @@ export function titleBucket(title: string): string {
 export function coverUrl(ref: string): string {
   if (ref.startsWith("l:")) {
     const i = ref.indexOf("/");
-    const system = ref.slice(2, i);
+    const repo = ref.slice(2, i).replaceAll(" ", "_");
     const file = ref.slice(i + 1);
-    return `https://thumbnails.libretro.com/${encodeURIComponent(system)}/Named_Boxarts/${encodeURIComponent(file)}.png`;
+    return `https://raw.githubusercontent.com/libretro-thumbnails/${encodeURIComponent(repo)}/HEAD/Named_Boxarts/${encodeURIComponent(file)}.png`;
   }
   if (ref.startsWith("s:")) return `https://cdn2.steamgriddb.com/${ref.slice(2)}`;
   if (ref.startsWith("i:")) return `https://images.igdb.com/igdb/image/upload/t_cover_big/${ref.slice(2)}.jpg`;

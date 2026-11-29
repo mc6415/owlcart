@@ -48,10 +48,17 @@ pub fn title_bucket(title: &str) -> String {
 }
 
 /// Expands a compact cover reference. Must match `coverUrl` in src/lib/names.ts.
+///
+/// libretro's covers come from its GitHub repos: one per system, with "_" for
+/// spaces. HEAD because some repos' default branch is "master", others' "main".
 pub fn cover_url(r: &str) -> String {
     if let Some((system, file)) = r.strip_prefix("l:").and_then(|p| p.split_once('/')) {
         let enc = |s: &str| url::form_urlencoded::byte_serialize(s.as_bytes()).collect::<String>().replace('+', "%20");
-        format!("https://thumbnails.libretro.com/{}/Named_Boxarts/{}.png", enc(system), enc(file))
+        format!(
+            "https://raw.githubusercontent.com/libretro-thumbnails/{}/HEAD/Named_Boxarts/{}.png",
+            enc(&system.replace(' ', "_")),
+            enc(file)
+        )
     } else if let Some(p) = r.strip_prefix("s:") {
         format!("https://cdn2.steamgriddb.com/{p}")
     } else if let Some(id) = r.strip_prefix("i:") {
@@ -277,7 +284,7 @@ mod tests {
         assert_eq!(cover_url("https://x/y.png"), "https://x/y.png");
         assert_eq!(
             cover_url("l:Microsoft - Xbox/Tron 2.0 - Killer App (USA)"),
-            "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Tron%202.0%20-%20Killer%20App%20%28USA%29.png"
+            "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/HEAD/Named_Boxarts/Tron%202.0%20-%20Killer%20App%20%28USA%29.png"
         );
     }
 

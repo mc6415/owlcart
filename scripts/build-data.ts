@@ -143,7 +143,7 @@ async function buildConsole(
         const c = covers[t];
         // New titles and ones with no cover or only IGDB's; with --libretro, any.
         if (t in covers && c && !c.startsWith("i:") && !(all && !c.startsWith("l:"))) continue;
-        const ref = libretroCover(index, t);
+        const ref = await libretroCover(index, t);
         if (ref && ref !== c) {
           covers[t] = ref;
           fromLibretro++;
